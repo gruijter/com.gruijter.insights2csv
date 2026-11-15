@@ -9,8 +9,8 @@
   "dependencies": {
     "@clinth/smb3-client": "^0.2.4",
     "archiver": "^8.0.0",
-    "basic-ftp": "^6.2.3",
-    "homey-api": "^3.21.0",
+    "basic-ftp": "^6.2.6",
+    "homey-api": "^3.21.3",
     "ssh2-sftp-client": "^12.1.1",
     "webdav": "^5.11.0"
   },
