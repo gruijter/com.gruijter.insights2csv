@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@tryjsky/v9u-smb2": "^1.1.0",
+    "@clinth/smb3-client": "^0.2.4",
     "archiver": "^8.0.0",
     "basic-ftp": "^6.2.3",
     "homey-api": "^3.21.0",
