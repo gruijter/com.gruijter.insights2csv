@@ -1,4 +1,7 @@
 {
+  "5.5.0": {
+    "en": "Added SMB3 with signing and encryption. Fixed SMB uploads that could fail unnoticed. Clearer SMB error messages. Upgrade dependencies."
+  },
   "5.4.0": {
     "en": "Fix stop and restart of a running export. Fix WebDAV separate folders. Fix week periods on Sunday. Fix purge before first export. Reduced memory use. Stability fixes. Upgrade dependencies."
   },
