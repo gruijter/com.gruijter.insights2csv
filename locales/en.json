@@ -72,5 +72,20 @@
 			"deleteWarning": "Delete all logs?",
 			"deleted": "All logs have been deleted"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "The network share must look like //myNas/share.",
+			"hostNotFound": "Cannot find the NAS, check the network share.",
+			"noConnection": "Cannot connect to the NAS, check the network share and port.",
+			"smb1Only": "Enable SMB2 or newer on the NAS.",
+			"connectionLost": "The connection to the NAS was lost.",
+			"logonFailure": "Wrong username, password or domain.",
+			"accessDenied": "No permission to write to this folder.",
+			"badShare": "This network share does not exist.",
+			"diskFull": "The NAS is full.",
+			"notFolder": "__name__ is a file, not a folder.",
+			"other": "SMB error: __error__"
+		}
 	}
 }

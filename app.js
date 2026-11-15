@@ -222,7 +222,7 @@ class App extends Homey.App {
     }
     if (this.smbHelper) {
       try {
-        this.smbHelper.close();
+        this.smbHelper.abort();
       } catch { /* ignore */ }
     }
   }

@@ -73,5 +73,20 @@
 			"deleteWarning": "Usunąć wszystkie logi?",
 			"deleted": "Wszystkie logi zostały usunięte"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "Udział sieciowy musi wyglądać jak //mojNas/udzial.",
+			"hostNotFound": "Nie znaleziono NAS, sprawdź udział sieciowy.",
+			"noConnection": "Brak połączenia z NAS, sprawdź udział sieciowy i port.",
+			"smb1Only": "Włącz SMB2 lub nowszy na NAS.",
+			"connectionLost": "Połączenie z NAS zostało przerwane.",
+			"logonFailure": "Błędna nazwa użytkownika, hasło lub domena.",
+			"accessDenied": "Brak uprawnień do zapisu w tym folderze.",
+			"badShare": "Ten udział sieciowy nie istnieje.",
+			"diskFull": "NAS jest pełny.",
+			"notFolder": "__name__ to plik, a nie folder.",
+			"other": "Błąd SMB: __error__"
+		}
 	}
 }

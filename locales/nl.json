@@ -62,15 +62,30 @@
 			"confirmStopExport": "Lopende export afbreken?",
 			"exportStopped": "Lopende export is afgebroken",
 			"backupInitiated": "Export van Insights is begonnen.",
-			"waitBetweenEntities":"Wacht tussen exporterende entiteiten (seconden)",
-			"onlyZipWithLogs":"Maak alleen bestanden aan voor entiteiten met logs",
-			"includeLocalDateTime":"Inclusief locale datum en tijd in csv"
+			"waitBetweenEntities": "Wacht tussen exporterende entiteiten (seconden)",
+			"onlyZipWithLogs": "Maak alleen bestanden aan voor entiteiten met logs",
+			"includeLocalDateTime": "Inclusief locale datum en tijd in csv"
 		},
 		"tab5": {
 			"title": "Logs",
 			"deleteLogs": "Verwijder logs",
 			"deleteWarning": "Verwijder alle logs?",
 			"deleted": "Alle logs zijn verwijderd"
+		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "De netwerkshare moet eruitzien als //mijnNas/share.",
+			"hostNotFound": "NAS niet gevonden, controleer de netwerkshare.",
+			"noConnection": "Geen verbinding met de NAS, controleer de netwerkshare en poort.",
+			"smb1Only": "Zet SMB2 of nieuwer aan op de NAS.",
+			"connectionLost": "De verbinding met de NAS is verbroken.",
+			"logonFailure": "Verkeerde gebruikersnaam, wachtwoord of domein.",
+			"accessDenied": "Geen rechten om in deze map te schrijven.",
+			"badShare": "Deze netwerkshare bestaat niet.",
+			"diskFull": "De NAS is vol.",
+			"notFolder": "__name__ is een bestand, geen map.",
+			"other": "SMB-fout: __error__"
 		}
 	}
 }

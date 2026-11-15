@@ -73,5 +73,20 @@
 			"deleteWarning": "Alle Protokolle löschen?",
 			"deleted": "Alle Protokolle wurden gelöscht"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "Die Netzwerkfreigabe muss wie //meinNas/freigabe aussehen.",
+			"hostNotFound": "NAS nicht gefunden, prüfen Sie die Netzwerkfreigabe.",
+			"noConnection": "Keine Verbindung zum NAS, prüfen Sie Netzwerkfreigabe und Port.",
+			"smb1Only": "Aktivieren Sie SMB2 oder neuer auf dem NAS.",
+			"connectionLost": "Die Verbindung zum NAS wurde unterbrochen.",
+			"logonFailure": "Falscher Benutzername, Passwort oder Domäne.",
+			"accessDenied": "Keine Berechtigung, in diesen Ordner zu schreiben.",
+			"badShare": "Diese Netzwerkfreigabe existiert nicht.",
+			"diskFull": "Das NAS ist voll.",
+			"notFolder": "__name__ ist eine Datei, kein Ordner.",
+			"other": "SMB-Fehler: __error__"
+		}
 	}
 }

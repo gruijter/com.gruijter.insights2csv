@@ -73,5 +73,20 @@
 			"deleteWarning": "Eliminare tutti i registri?",
 			"deleted": "Tutti i registri sono stati eliminati"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "La condivisione di rete deve essere come //mioNas/condivisione.",
+			"hostNotFound": "NAS non trovato, controlla la condivisione di rete.",
+			"noConnection": "Impossibile connettersi al NAS, controlla la condivisione di rete e la porta.",
+			"smb1Only": "Attiva SMB2 o superiore sul NAS.",
+			"connectionLost": "La connessione al NAS è stata persa.",
+			"logonFailure": "Nome utente, password o dominio errati.",
+			"accessDenied": "Nessun permesso di scrittura in questa cartella.",
+			"badShare": "Questa condivisione di rete non esiste.",
+			"diskFull": "Il NAS è pieno.",
+			"notFolder": "__name__ è un file, non una cartella.",
+			"other": "Errore SMB: __error__"
+		}
 	}
 }

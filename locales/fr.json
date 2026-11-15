@@ -73,5 +73,20 @@
 			"deleteWarning": "Supprimer tous les journaux ?",
 			"deleted": "Tous les journaux ont été supprimés"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "Le partage réseau doit ressembler à //monNas/partage.",
+			"hostNotFound": "NAS introuvable, vérifiez le partage réseau.",
+			"noConnection": "Impossible de se connecter au NAS, vérifiez le partage réseau et le port.",
+			"smb1Only": "Activez SMB2 ou plus récent sur le NAS.",
+			"connectionLost": "La connexion au NAS a été perdue.",
+			"logonFailure": "Nom d'utilisateur, mot de passe ou domaine incorrect.",
+			"accessDenied": "Pas d'autorisation d'écrire dans ce dossier.",
+			"badShare": "Ce partage réseau n'existe pas.",
+			"diskFull": "Le NAS est plein.",
+			"notFolder": "__name__ est un fichier, pas un dossier.",
+			"other": "Erreur SMB : __error__"
+		}
 	}
 }

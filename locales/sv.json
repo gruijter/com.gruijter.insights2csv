@@ -73,5 +73,20 @@
 			"deleteWarning": "Ta bort alla loggar?",
 			"deleted": "Alla loggar har tagits bort"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "Nätverksdelningen ska se ut som //minNas/delning.",
+			"hostNotFound": "NAS hittades inte, kontrollera nätverksdelningen.",
+			"noConnection": "Kan inte ansluta till NAS, kontrollera nätverksdelningen och porten.",
+			"smb1Only": "Aktivera SMB2 eller nyare på NAS:en.",
+			"connectionLost": "Anslutningen till NAS:en bröts.",
+			"logonFailure": "Fel användarnamn, lösenord eller domän.",
+			"accessDenied": "Ingen behörighet att skriva i den här mappen.",
+			"badShare": "Den här nätverksdelningen finns inte.",
+			"diskFull": "NAS:en är full.",
+			"notFolder": "__name__ är en fil, inte en mapp.",
+			"other": "SMB-fel: __error__"
+		}
 	}
 }

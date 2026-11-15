@@ -73,5 +73,20 @@
 			"deleteWarning": "¿Eliminar todos los registros?",
 			"deleted": "Se han eliminado todos los registros"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "El recurso compartido debe tener la forma //miNas/recurso.",
+			"hostNotFound": "No se encuentra el NAS, revise el recurso compartido.",
+			"noConnection": "No se puede conectar al NAS, revise el recurso compartido y el puerto.",
+			"smb1Only": "Active SMB2 o superior en el NAS.",
+			"connectionLost": "Se perdió la conexión con el NAS.",
+			"logonFailure": "Usuario, contraseña o dominio incorrectos.",
+			"accessDenied": "Sin permiso para escribir en esta carpeta.",
+			"badShare": "Este recurso compartido no existe.",
+			"diskFull": "El NAS está lleno.",
+			"notFolder": "__name__ es un archivo, no una carpeta.",
+			"other": "Error SMB: __error__"
+		}
 	}
 }

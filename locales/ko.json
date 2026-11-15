@@ -73,5 +73,20 @@
 			"deleteWarning": "모든 로그를 삭제하시겠습니까?",
 			"deleted": "모든 로그가 삭제되었습니다"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "네트워크 공유는 //myNas/share 형식이어야 합니다.",
+			"hostNotFound": "NAS를 찾을 수 없으니 네트워크 공유를 확인하십시오.",
+			"noConnection": "NAS에 연결할 수 없으니 네트워크 공유와 포트를 확인하십시오.",
+			"smb1Only": "NAS에서 SMB2 이상을 켜십시오.",
+			"connectionLost": "NAS와의 연결이 끊어졌습니다.",
+			"logonFailure": "사용자 이름, 비밀번호 또는 도메인이 틀렸습니다.",
+			"accessDenied": "이 폴더에 쓸 권한이 없습니다.",
+			"badShare": "이 네트워크 공유가 없습니다.",
+			"diskFull": "NAS가 가득 찼습니다.",
+			"notFolder": "__name__은(는) 폴더가 아니라 파일입니다.",
+			"other": "SMB 오류: __error__"
+		}
 	}
 }

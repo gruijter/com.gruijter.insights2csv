@@ -73,5 +73,20 @@
 			"deleteWarning": "Slet alle logfiler?",
 			"deleted": "Alle logfiler er blevet slettet"
 		}
+	},
+	"errors": {
+		"smb": {
+			"shareFormat": "Netværksdrevet skal se ud som //minNas/share.",
+			"hostNotFound": "NAS ikke fundet, tjek netværksdrevet.",
+			"noConnection": "Kan ikke forbinde til NAS, tjek netværksdrevet og porten.",
+			"smb1Only": "Slå SMB2 eller nyere til på NAS'en.",
+			"connectionLost": "Forbindelsen til NAS'en blev afbrudt.",
+			"logonFailure": "Forkert brugernavn, adgangskode eller domæne.",
+			"accessDenied": "Ingen tilladelse til at skrive i denne mappe.",
+			"badShare": "Dette netværksdrev findes ikke.",
+			"diskFull": "NAS'en er fuld.",
+			"notFolder": "__name__ er en fil, ikke en mappe.",
+			"other": "SMB-fejl: __error__"
+		}
 	}
 }
